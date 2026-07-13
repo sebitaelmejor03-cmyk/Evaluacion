@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook Gamer ASUS ROG Strix G16",
+    "precio": 1299990,
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhWLZefrxDni0J4FJwxUKAD5rKFi3ytw0aFSjszKFx-A&s=10",
+    "categoria": "Notebook"
+  },
+  {
+    "id": 2,
+    "nombre": "iPhone 15 Pro Max 256GB",
+    "precio": 1219990,
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ_hY-2Lbass3FUrWD-yiyaWB7K8JH4tDPhJfqXtVk-w&s=10",
+    "categoria": "Celular"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor LG UltraGear 27\" 165Hz QHD",
+    "precio": 349990,
+    "valoracion": 4,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZr3kn0GYPh24sGLC1VXMa61g8e7GY-HFpS4RDuOMZw&s=10",
+    "categoria": "Monitor"
+  },
+  {
+    "id": 4,
+    "nombre": "Mouse Gamer Logitech G502 HERO",
+    "precio": 49990,
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbKPbz9P2VV7vYTZq4amjyQxJKkTxIpXlVWDDfFjIcA&s=10",
+    "categoria": "Mouse"
+  },
+  {
+    "id": 5,
+    "nombre": "Teclado Mecánico Redragon",
+    "precio": 39990,
+    "valoracion": 4,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnihcM0RWzWj39GW3SNdmWRwDpEK-LFxrJ8-roTOlK8g&s=10",
+    "categoria": "Teclado"
+  },
+  {
+    "id": 6,
+    "nombre": "Audífonos HyperX Cloud II",
+    "precio": 79990,
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqGXtAoZLobkKplWaQeaOOonZ3D5_bWsvaeQCdyQGs4A&s=10",
+    "categoria": "Audífonos"
+  },
+  {
+    "id": 7,
+    "nombre": "SSD Kingston 1TB NVMe",
+    "precio": 64990,
+    "valoracion": 4,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHpuU4DapJR5DEeWMm2nNogueePRYQbojCYG5VNuir1Q&s=10",
+    "categoria": "Almacenamiento"
+  },
+  {
+    "id": 8,
+    "nombre": "Memoria RAM Corsair 16GB DDR4",
+    "precio": 45990,
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnQzAF-DvHej1Hy3jZEYZbN-xXI2W6-ClmqaSv8HXMLA&s=10",
+    "categoria": "RAM"
+  },
+  {
+    "id": 9,
+    "nombre": "Notebook ASUS TUF Gaming A15",
+    "precio": 899990,
+    "categoria": "Notebook",
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEaF7Bu7lENXn82s2NZyhg51SiBLGBKGx61ZqfE7XRfg&s=10"
+  },
+  {
+    "id": 10,
+    "nombre": "Samsung Galaxy S24+",
+    "precio": 1049990,
+    "categoria": "Smartphone",
+    "valoracion": 4,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQFXGjRcpNCEG73A-IIfSChP6OwMMuZxQ5UYxSf1bQbg&s=10"
+  },
+  {
+    "id": 11,
+    "nombre": "Monitor ASUS TUF Gaming 24\" 180Hz",
+    "precio": 169990,
+    "categoria": "Monitor",
+    "valoracion": 5,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTKr-ZFRAXaoPFSEcSJZNXQq5GNDEqcO0rDNEN3xs0jw&s"
+  },
+  {
+    "id": 12,
+    "nombre": "Audífonos HyperX Cloud Alpha Wireless",
+    "precio": 149990,
+    "categoria": "Accesorios",
+    "valoracion": 4,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkxtaeaT6sGhyryU_6pWU3SY0QqQu13vOyIaO_2dKNQw&s=10"
+  }
+]
